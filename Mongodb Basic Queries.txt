@@ -37,6 +37,13 @@ create new collection :
 ------> To update many values based on position :
    EG :  db.employee.updateMany({"details.position":"Front end Developer"},{$set:{"details.salary":9000}})
 
+------->  To delete a single exisiting value : 
+   EG : db.employee.deleteOne({name:"Aravind"})
+------->  To delete a many exisiting value based on condition : 
+   EG : db.employee.deleteMany({name:"Aravind"})
+------->  To delete a all exisiting values in a collection : 
+   EG : db.employee.deleteMany({})
+
 ------> Create a collection as empty :
    EG :  db.createCollection("users",{ })
 
