@@ -7,6 +7,13 @@ DB's list -> show dbs
 create a new db :
    use shop
    db.products.insertOne({}) <-- give a json inside this method
+Delete a db:
+   db.dropDatabase();
+Delete a collection:
+   db.test.drop() // db.collectionName.drop()
+create new collection :
+   db.test.createCollection("test",{capped:true,autoIndex:true,size:6142567,max:100}) // size is bytes and once its reached more that max size it creates another one and copies that existing data and extend its size.
+
 
   ---> Insert into DB :
 
